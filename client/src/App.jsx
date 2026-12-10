@@ -91,6 +91,7 @@ return (
     <div className="min-h-screen bg-amber-600  flex-col p-3">
      <h1 className='mb-5'>REACT = FASTAPI</h1>
      <h2>gitHub branch add-heading</h2>
+     <h3>branch-1 via terminal</h3>
 
      <button type="button" onClick={checkServer} className='border outline-2 bg-amber-100 '>say hello</button>
      {serverMsg && <p>Server Replied:<strong>{serverMsg}</strong></p>}
