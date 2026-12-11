@@ -32,7 +32,7 @@ function Prediction() {
             if(!res.ok)
               throw new Error(`HTTP ERROR:${res.status}`);
             const result=await res.json();
-            if(result!==0 || result!==1)
+            if(result!==0 && result!==1)
                 throw new Error("Unexpected response format from server")
 
             setPrediction(result);
